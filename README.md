@@ -1,10 +1,39 @@
-# Yarim Tun
+# Yarim Tun — Mafia
 
-O‘zbek tilidagi, 5–10 kishilik Mafia o‘yini. Bir partiyada tun, yozishma orqali muhokama va ovoz berish bosqichlari bor. Ilovaga Telegram guruh qo‘ng‘irog‘idan qaytganda server o‘yinning joriy holatini yuboradi.
+**5–10 do‘st uchun o‘zbekcha Mafia o‘yini.** Yashirin rol oling, tongda gumondorlarni muhokama qiling va ovoz bering.
 
-Guruhda o‘ynash uchun botni guruhga qo‘shing va `/start` deb yozing. Bot guruhga xona kodi va qo‘shilish tugmasini yuboradi. Buyruqni yuborgan o‘yinchi xona egasi bo‘ladi. O‘yin boshlanishi, tun va kun almashishi, ovoz berish boshlanishi, raund natijasi hamda g‘olib haqidagi xabarlar o‘sha guruh yoki mavzuga yuboriladi. Ovoz berish xabarida qolgan vaqt ko‘rsatiladi va tugashiga 10 soniya qolganda eslatma yuboriladi. Rollar va ovozlar har bir o‘yinchining Telegram Mini App oynasida boshqariladi.
+**[Telegramda o‘ynash · @mofia_game](https://t.me/mofia_game)** · [O‘yin sahifasini ko‘rish](https://mafia.boostme.uz/)
 
-**Jonli davrada** rejimi bir joyga yig‘ilgan 5–10 o‘yinchi uchun. **Jonli xona yaratish** orqali do‘stlaringizga kod yoki taklif yuboring. Har kim o‘z telefonida rolini ko‘radi va ovoz beradi. Boshlovchi vaqtni sozlaydi, pauza qiladi, 15 soniya qo‘shadi yoki keyingi bosqichga o‘tadi. **Diktorni yoqish** tugmasi o‘zbekcha ovozni boshlovchining telefonida yoqadi. **Bitta telefonda** usulida kartalarni navbat bilan oching va tun hamda ovoz natijalarini qo‘lda belgilang.
+[![Yarim Tun illyustratsiyasi — yomg‘irli ko‘cha va tungi shahar chiroqlari](assets/telegram-welcome.jpg)](https://t.me/mofia_game)
+
+## Qanday o‘ynaladi?
+
+| Rejim | Boshlash |
+| --- | --- |
+| **Telegram Mini App** | Botda **O‘yinni ochish** tugmasini bosing. Xona yarating va do‘stlaringizga taklif havolasi yoki xona kodini yuboring. |
+| **Telegram guruhi** | Botni guruhga qo‘shing va `/start` yozing. Bot xona kodi va qo‘shilish tugmasini yuboradi. |
+| **Jonli davrada** | Har kim o‘z telefonida yashirin rol olishi uchun **Jonli xona yaratish**ni tanlang. **Bitta telefonda** rejimida kartalarni navbat bilan oching va raund natijalarini qo‘lda belgilang. |
+
+Raund **35 soniya tun**, **90 soniya muhokama** va **30 soniya ovoz berish**dan iborat. Tirik o‘yinchilar Mini App ichida yozishishi yoki Telegram guruh qo‘ng‘irog‘ida gaplashishi mumkin. Ilovaga qaytgan o‘yinchi joriy bosqich va qolgan vaqtni ko‘radi.
+
+Guruh boti o‘yin boshlanishi, tun va kun almashishi, ovoz berish, raund natijasi va g‘olib haqida xabar beradi. Ovoz berish tugashiga 10 soniya qolganda eslatma yuboradi. Jonli davrada boshlovchi vaqtni sozlaydi, taymerni pauza qiladi, 15 soniya qo‘shadi yoki navbatdagi bosqichga o‘tadi. O‘zbekcha diktorni boshlovchi o‘z telefonida yoqishi mumkin.
+
+## Rol kartalari
+
+| Mafiya | Detektiv | Shifokor | Tinch aholi |
+| :---: | :---: | :---: | :---: |
+| <img src="public/art/mafia.webp" width="144" alt="Mafiya portreti"> | <img src="public/art/detective.webp" width="144" alt="Detektiv portreti"> | <img src="public/art/doctor.webp" width="144" alt="Shifokor portreti"> | <img src="public/art/citizen.webp" width="144" alt="Tinch aholi portreti"> |
+| Tunda nishon tanlaydi | Gumondorni tekshiradi | Bir o‘yinchini himoya qiladi | Muhokama qiladi va ovoz beradi |
+
+5–7 o‘yinchiga bitta, 8–10 o‘yinchiga ikkita Mafiya tushadi. Har partiyada bittadan Detektiv va Shifokor bo‘ladi. Barcha Mafiya a’zolari o‘yindan chiqsa, shahar yutadi. Tirik Mafiya a’zolari soni boshqa tirik o‘yinchilar soniga tenglashsa yoki oshsa, Mafiya yutadi.
+
+## O‘yin animatsiyasi
+
+<img src="public/art/motion/rain.gif" width="640" alt="Yarim Tun bosh sahifasidagi yomg‘ir animatsiyasi">
+
+## Texnik tuzilma
+
+Interfeys React va TypeScript’da yozilgan. Node.js serveri Telegram sessiyalarini tekshiradi, o‘yin qoidalari va taymerlarni boshqaradi hamda har bir o‘yinchiga WebSocket orqali uning holatini yuboradi. Xonalar va partiyalar SQLite’da saqlanadi.
 
 ## Mahalliy sinov
 
