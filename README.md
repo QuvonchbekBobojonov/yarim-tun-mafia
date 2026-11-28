@@ -6,6 +6,14 @@
 
 [![Yarim Tun illyustratsiyasi — yomg‘irli ko‘cha va tungi shahar chiroqlari](assets/telegram-welcome.jpg)](https://t.me/mofia_game)
 
+## Telefonda qanday ko‘rinadi?
+
+Telefon o‘lchamidagi brauzerda olingan haqiqiy o‘yin skrinshotlari. Kutish xonasi va ovoz berishda sinov o‘yinchilari qatnashgan.
+
+| Bosh ekran | Kutish xonasi | Ovoz berish |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/bosh-ekran.jpg" width="224" alt="Yarim Tun bosh ekrani, xona yaratish va kod bilan kirish tugmalari"> | <img src="assets/screenshots/kutish-xonasi.jpg" width="224" alt="Kutish xonasi, taklif kodi, o‘yinchilar va o‘yinni boshlash tugmasi"> | <img src="assets/screenshots/ovoz-berish.jpg" width="224" alt="Ovoz berish bosqichi, sanoq taymeri va tanlash mumkin bo‘lgan o‘yinchilar"> |
+
 ## Qanday o‘ynaladi?
 
 | Rejim | Boshlash |
