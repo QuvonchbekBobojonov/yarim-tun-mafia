@@ -35,7 +35,8 @@ async function main() {
     const commands = await callTelegram(token, 'getMyCommands', { scope });
     const groupCommands = [
       { command: 'start', description: 'Guruhda Mafia xonasini ochish' },
-      { command: 'mafia', description: 'Mafia xonasiga kirish' }
+      { command: 'mafia', description: 'Mafia xonasiga kirish' },
+      { command: 'screens', description: 'O‘yin ekranlarini ko‘rish' }
     ];
     await callTelegram(token, 'setMyCommands', {
       scope, commands: [...groupCommands, ...commands.filter(item => !groupCommands.some(entry => entry.command === item.command))]
@@ -45,6 +46,7 @@ async function main() {
       { command: 'start', description: 'Yarim Tun o‘yinini ochish' },
       { command: 'help', description: 'Xona ochish va qo‘shilish bo‘yicha yordam' },
       { command: 'rules', description: 'Mafia qoidalarini ko‘rish' },
+      { command: 'screens', description: 'O‘yin ekranlarini ko‘rish' },
       { command: 'privacy', description: 'Maxfiylik ma’lumoti' }
     ];
     const existing = await callTelegram(token, 'getMyCommands', { scope: privateScope });

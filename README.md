@@ -20,6 +20,7 @@ Telefon o‘lchamidagi brauzerda olingan haqiqiy o‘yin skrinshotlari. Kutish x
 | --- | --- |
 | **Telegram Mini App** | Botda **O‘yinni ochish** tugmasini bosing. Xona yarating va do‘stlaringizga taklif havolasi yoki xona kodini yuboring. |
 | **Telegram guruhi** | Botni guruhga qo‘shing va `/start` yozing. Bot xona kodi va qo‘shilish tugmasini yuboradi. |
+| **Ekranlar** | Botga `/screens` yuboring: bosh ekran, kutish xonasi va ovoz berish ko‘rinishlari albomda chiqadi. |
 | **Jonli davrada** | Har kim o‘z telefonida yashirin rol olishi uchun **Jonli xona yaratish**ni tanlang. **Bitta telefonda** rejimida kartalarni navbat bilan oching va raund natijalarini qo‘lda belgilang. |
 
 Raund **35 soniya tun**, **90 soniya muhokama** va **30 soniya ovoz berish**dan iborat. Tirik o‘yinchilar Mini App ichida yozishishi yoki Telegram guruh qo‘ng‘irog‘ida gaplashishi mumkin. Ilovaga qaytgan o‘yinchi joriy bosqich va qolgan vaqtni ko‘radi.

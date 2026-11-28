@@ -2,6 +2,15 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 
 export const WEBHOOK_PATH = '/api/telegram/webhook';
 export const PLAY_BUTTON = 'O‘yinni ochish';
+const SCREENSHOTS = [
+  ['bosh-ekran.jpg', '🏙 Bosh ekran'],
+  ['kutish-xonasi.jpg', '👥 Kutish xonasi'],
+  ['ovoz-berish.jpg', '🗳 Ovoz berish']
+].map(([file, caption]) => ({
+  type: 'photo',
+  media: 'https://raw.githubusercontent.com/QuvonchbekBobojonov/yarim-tun-mafia/main/assets/screenshots/' + file,
+  caption
+}));
 
 export function webhookSecret(botToken) {
   return createHmac('sha256', botToken).update('yarim-tun/start-webhook/v1').digest('hex');
@@ -37,7 +46,9 @@ export function installTelegramWebhook(app, db, { botToken, botUsername, legacyB
 
   async function reply(updateId, body) {
     try {
-      await send('sendMessage', body);
+      if (body.album) await send('sendMediaGroup', { chat_id: body.chat_id, media: body.album });
+      if (body.message) await send('sendMessage', body.message);
+      else if (!body.album) await send('sendMessage', body);
     } catch (error) {
       if (error.status !== 403) throw error;
     }
@@ -86,6 +97,17 @@ export function installTelegramWebhook(app, db, { botToken, botUsername, legacyB
         chat_id: chatId,
         text: '🔒 Maxfiylik ma’lumoti\n\nYarim Tun Telegram hisobingiz va xonadagi o‘yin holatini sessiya hamda o‘yin ishlashi uchun ishlatadi.',
         reply_markup: { inline_keyboard: [[{ text: 'To‘liq ma’lumot', url: new URL('/privacy.html', origin).href }]] }
+      };
+    }
+    if (command === '/screens' && ['private', 'group', 'supergroup'].includes(message.chat.type)) {
+      return {
+        chat_id: chatId,
+        album: SCREENSHOTS,
+        message: {
+          chat_id: chatId,
+          text: '🌙 Yarim Tun telefonda shunday ko‘rinadi. O‘yinni ochib, do‘stlaringiz bilan boshlang.',
+          reply_markup: { inline_keyboard: [[play]] }
+        }
       };
     }
     const opensRoom = command === '/mafia' || (command === '/start' && (!argument || argument === 'mafia'));
